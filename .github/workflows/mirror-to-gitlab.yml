@@ -4,6 +4,7 @@ on:
     branches: ['**']
   delete:
   create:
+  workflow_dispatch:
 jobs:
   mirror:
     runs-on: ubuntu-latest
